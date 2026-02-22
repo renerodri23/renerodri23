@@ -48,10 +48,10 @@ Enfocado en arquitectura por capas, buenas prácticas y código limpio para apli
 ### API Development
 > Construcción de APIs robustas y bien estructuradas
 
-- 🔹 Diseño de APIs RESTful escalables  
-- 🔹 Estructuración clara de endpoints  
-- 🔹 Manejo eficiente de requests & responses  
-- 🔹 Validación de datos y gestión de errores  
+- Diseño de APIs RESTful escalables  
+- Estructuración clara de endpoints  
+- Manejo eficiente de requests & responses  
+- Validación de datos y gestión de errores  
 
 </td>
 <td width="50%" valign="top">
@@ -59,10 +59,10 @@ Enfocado en arquitectura por capas, buenas prácticas y código limpio para apli
 ### Backend Architecture
 > Enfoque en código limpio y arquitectura mantenible
 
-- 🔹 Arquitectura por capas (Layered Architecture)  
-- 🔹 Estructura orientada a servicios  
-- 🔹 Buenas prácticas de Clean Code  
-- 🔹 Organización modular del proyecto  
+- Arquitectura por capas (Layered Architecture)  
+- Estructura orientada a servicios  
+- Buenas prácticas de Clean Code  
+- Organización modular del proyecto  
 
 </td>
 </tr>
